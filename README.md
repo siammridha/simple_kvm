@@ -205,12 +205,8 @@ server is set up.
 
 ## Development
 
-Run this once per clone, so the tracked commit-msg hook (blocks
-`Co-Authored-By` trailers) is active:
-
-```sh
-git config core.hooksPath hooks
-```
+Git hooks come from `~/.githooks` on the host (shared by every project; see
+github.com/siammridha/devcontainer-template).
 
 ```sh
 cargo build
